@@ -10,7 +10,7 @@ An end-to-end data analysis project on 10,000 bank customers: data cleaning, fea
 
 | Overview | Churn Drivers | Segments & Actions |
 |---|---|---|
-| ![Overview_Dash](image/Overview_Dash.png) | ![Churn rate_Dash](image/Churn_rate_Dash.png) | ![Segment_Dash](image/Segment_Dash.png) |
+| ![Overview_Dash](Overview_Dash.png) | ![Churn rate_Dash](Churn_rate_Dash.png) | ![Segment_Dash](Segment_Dash.png) |
 
 
 ---
