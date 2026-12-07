@@ -8,9 +8,9 @@ An end-to-end data analysis project on 10,000 bank customers: data cleaning, fea
 
 ## Dashboard Preview
 
-| Overview | Churn Drivers | Segments & Actions |
-|---|---|---|
-| ![Overview_Dash](Overview_Dash.png) | ![Churn rate_Dash](Churn_rate_Dash.png) | ![Segment_Dash](Segment_Dash.png) |
+| Cover | Overview | Churn Drivers | Segments & Actions |
+|---|---|---|---|
+| ![Cover](Cover.png) | ![Overview_Dash](Overview_Dash.png) | ![Churn rate_Dash](Churn_rate_Dash.png) | ![Segment_Dash](Segment_Dash.png) |
 
 
 ---
@@ -19,7 +19,7 @@ An end-to-end data analysis project on 10,000 bank customers: data cleaning, fea
 
 About **20% of customers leave the bank**, and the bank cannot tell who is at risk or what to do about it. This project finds the main drivers of churn, groups customers into segments, and recommends a retention action for each segment.
 
-Full requirements are in [BRD.md](BRD.md).
+Full requirements are in [BRD.md](BRD for Churn Analysis.pdf).
 
 ## Objectives
 
