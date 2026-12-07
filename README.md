@@ -19,7 +19,7 @@ An end-to-end data analysis project on 10,000 bank customers: data cleaning, fea
 
 About **20% of customers leave the bank**, and the bank cannot tell who is at risk or what to do about it. This project finds the main drivers of churn, groups customers into segments, and recommends a retention action for each segment.
 
-Full requirements are in [BRD.md](BRD for Churn Analysis.pdf).
+Full requirements are in [BRD for Churn Analysis.pdf](BRD for Churn Analysis.pdf).
 
 ## Objectives
 
